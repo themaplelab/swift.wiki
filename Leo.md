@@ -13,7 +13,7 @@
 
 ##### Past Week:
 - Fix ApplyInst crash https://github.com/themaplelab/swift/pull/13 and also fixes two potential crashes related to pointer cast.
-- Use `SILInstructionVisitor` to replace the switch block in `InstrKindInfoGetter.h`.
+- Use `SILInstructionVisitor` to replace the switch block in `InstrKindInfoGetter.h`. https://github.com/themaplelab/swift/pull/14
 
 ##### Learned:
 - SILInstructionVisitor
