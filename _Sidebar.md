@@ -3,6 +3,7 @@
 UCOSP 2018:
 - [[Leo]]
 - [[Bryan]]
+- [[Anthony]]
 
 [[Getting Started]]
 
