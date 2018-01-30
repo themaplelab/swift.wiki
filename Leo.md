@@ -8,3 +8,16 @@
 ##### Next Week:
 - Help refactor the code.
 - Fix ApplyInst crash.
+
+## Date: Jan 30, 2018
+
+##### Past Week:
+- Fix ApplyInst crash https://github.com/themaplelab/swift/pull/13 and also fixes two potential crashes related to pointer cast.
+- Use `SILInstructionVisitor` to replace the switch block in `InstrKindInfoGetter.h`.
+
+##### Learned:
+- SILInstructionVisitor
+
+##### Next Week:
+- Refactor code.
+- Support more instructions.
