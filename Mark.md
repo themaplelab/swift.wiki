@@ -1,5 +1,5 @@
 ## Date: Jan 23, 2018
-**Learned:** </br>
+**Learned:**
 * SIL language
 * How Swift interfaces with WALA
 * Discussed with Bryan about how to implement float literal handling
