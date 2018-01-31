@@ -1,4 +1,4 @@
-<h1> Date: Jan 23, 2018 </h1>
+## Date: Jan 23, 2018
 **Learned:** </br>
 * SIL language
 * How Swift interfaces with WALA
