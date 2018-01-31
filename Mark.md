@@ -8,5 +8,6 @@
 * Resolve Issue #12 - 'handleAllocBoxInst() in InstrKindInfoGetter causes segfault'
 
 ## Date: Jan 30, 2018
-**Learned:**
+**Learned:** 
+
 **Next Week:**
