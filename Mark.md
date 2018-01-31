@@ -1,5 +1,5 @@
 <h1> Date: Jan 23, 2018 </h1>
-**Learned:**
+**Learned:** </br>
 * SIL language
 * How Swift interfaces with WALA
 * Discussed with Bryan about how to implement float literal handling
