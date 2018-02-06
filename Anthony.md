@@ -16,7 +16,7 @@ Date: Jan 31 - Feb 6
 
 ##### Next Week:
 - Look through the Dream+Diff.swift file and create more test cases 
-- Understand how "\(self)" works in swift
+- Understand how '"\(self)"' works in swift
 - Organize test cases somehow
 
 ### Cadence Report
