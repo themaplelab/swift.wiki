@@ -1,7 +1,28 @@
 ### Cadence Report
+Date: Jan 31 - Feb 6
+
+##### Work Done:
+- Created test cases for logical AND and logical OR
+- Created test cases for substring methods
+- Created uppercased test
+
+##### Difficulties:
+
+
+##### Learned:
+- Running swift from the terminal is very easy, simply type swift and then you can put in any swift commands that you wish
+- Given a series of logical ANDs, swift will process it left to right and stop evaluating after the first false
+- Similarly with logical ORs, swift will stop the evaluation after the first true (short circuit evaluation)
+
+##### Next Week:
+- Create more test cases 
+- Understand how "\(self)" works in swift
+- Organize test cases somehow
+
+### Cadence Report
 Date: Jan 23 - 30
 
-##### Word Done:
+##### Work Done:
 - Read the testcases already made for LucidDreams 
 - Looked through the model folder of LucidDreams and found syntax/functions that weren't already covered by the previous test suite 
 
