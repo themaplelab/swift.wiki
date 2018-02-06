@@ -21,3 +21,12 @@
 ##### Next Week:
 - Refactor code.
 - Support more instructions.
+
+## Date: Feb 6, 2018
+
+##### Past Week:
+- Finished code refactoring.
+
+##### Next Week:
+- Refactor code?
+- Support more instructions?
