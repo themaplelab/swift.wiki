@@ -15,7 +15,7 @@ Date: Jan 31 - Feb 6
 - Similarly with logical ORs, swift will stop the evaluation after the first true (short circuit evaluation)
 
 ##### Next Week:
-- Create more test cases 
+- Look through the Dream+Diff.swift file and create more test cases 
 - Understand how "\(self)" works in swift
 - Organize test cases somehow
 
