@@ -3,7 +3,7 @@ Date: Jan 31 - Feb 6
 
 ##### Work Done:
 - Created test cases for logical AND and logical OR
-- Created test cases for substring methods
+- Created test cases for substring methods including to: and from:
 - Created uppercased test
 
 ##### Difficulties:
