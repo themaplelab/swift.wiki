@@ -1,3 +1,14 @@
+## Jan 31 - Feb 6
+##### Work done:
+- Investigated the reason of Seg Fault for DebugValueInst
+##### Difficulties:
+- Not sure about how DebugValueInst should be handled in WALA
+##### Learned:
+- Some functions has "$error" as parameter but it doesn't appear on the argument list
+##### Next Week:
+- Continue on DebugValueInst
+- Take on one unfinished type
+
 ## Jan 24 - 30
 ##### Work done:
 - Finished on handling Float Literal using BigDecimal
@@ -7,6 +18,7 @@
 - How to create java class and call function through JNI
 ##### Next Week:
 - Continue on reading more codes to get a sense of how everything is put together
+- Fix DebugValueInst
 
 ## Jan 19 - 23
 ##### Work done:
