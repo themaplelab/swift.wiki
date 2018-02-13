@@ -1,3 +1,12 @@
+## Feb 7 - Feb 13
+##### Work done:
+- Made a fix for DebugValueInst, waiting for response
+##### Difficulties:
+- Not sure if we need special handle for $error
+##### Next Week:
+- Continue on DebugValueInst
+- Fix FloatLiteral so that it can handle both float, double and float80 if canonical SIL used
+
 ## Jan 31 - Feb 6
 ##### Work done:
 - Investigated the reason of Seg Fault for DebugValueInst
