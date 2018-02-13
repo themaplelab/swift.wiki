@@ -1,4 +1,22 @@
 ### Cadence Report
+Date: Feb 7 - Feb 13
+
+##### Work Done:
+- Renamed previous test cases
+- Looked into swift testcases located at https://github.com/apple/swift/tree/master/test/
+
+##### Difficulties:
+- Not sure how the tests will be executed, should we have a driver program?
+
+##### Learned:
+- Almost all swift testcases don't print anything, they just execute what they're testing
+
+##### Next Week:
+- Write more test cases
+- Replace print statements in tests with comments? 
+
+
+### Cadence Report
 Date: Jan 31 - Feb 6
 
 ##### Work Done:
