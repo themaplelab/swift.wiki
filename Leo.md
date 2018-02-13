@@ -46,3 +46,4 @@
 #### Next Week:
 
 - `BeginApplyInst`
+- Instruction folding
