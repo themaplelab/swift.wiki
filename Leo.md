@@ -28,5 +28,21 @@
 - Finished code refactoring.
 
 ##### Next Week:
-- Refactor code?
-- Support more instructions?
+- Refactor code
+- Support more instructions
+
+
+## Date: Feb 13, 2018
+
+#### Past Week:
+- Code Review #7
+- Canonical SIL or SILGen SIL #18
+- Help with fixing `handleAllocBoxInst()`
+
+
+#### Learned
+- box_alloc instruction
+
+#### Next Week:
+
+- `BeginApplyInst`
