@@ -32,6 +32,7 @@
 
 **Achieved:**
 * Wrote tests to trigger Issue #12
+* UOttawa administrative tasks for deliverable 0 and 1
 
 **Next Week:**
 * Resolve Issue #12 - 'handleAllocBoxInst() in InstrKindInfoGetter causes segfault'
