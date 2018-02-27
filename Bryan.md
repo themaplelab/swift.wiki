@@ -1,3 +1,10 @@
+## Feb 14 - Feb 27
+##### Work done:
+- Made a fix for DebugValueInst, created pull request, pending confirmation
+##### Next Week:
+- Depends on discussion on FloatLiteral, might produce a fix
+- Start work on `ThrowInst`
+
 ## Feb 7 - Feb 13
 ##### Work done:
 - Made a fix for DebugValueInst, waiting for response
