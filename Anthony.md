@@ -1,4 +1,19 @@
 ### Cadence Report
+Date: Feb 20 - Feb 27
+
+##### Work Done:
+Created testcases for sets and subtracting function.
+Looked at the graphics files in lucid dreams
+
+##### Learned:
+Sets are unordered collections. Since they are unordered, when they are printed out, the order varies each time.
+
+##### Next Week:
+Graphics tests? (CoreGraphics and/or UIKit)
+
+
+
+### Cadence Report
 Date: Feb 7 - Feb 13
 
 ##### Work Done:
