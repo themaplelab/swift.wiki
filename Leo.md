@@ -47,3 +47,19 @@
 
 - `BeginApplyInst`
 - Instruction folding
+
+## Date: Feb 27, 2018
+
+#### Past Week:
+- Float literal
+  - required passes `addMandatoryInlining` and `addDiagnosticConstantPropagation`
+- Simplify build process
+  - Upload .so file to maven repo.
+
+#### Learned
+
+- Optimization passes
+
+#### Next Week:
+
+- `BeginApplyInst` (working on)
