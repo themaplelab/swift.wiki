@@ -1,4 +1,4 @@
-## Feb 14 - Feb 27
+## Feb 28 - Mar 6
 ##### Work done:
 - Add if-statements to check if Float Literal is actually a float/double
 ##### Next Week:
