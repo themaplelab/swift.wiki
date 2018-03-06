@@ -40,24 +40,30 @@
 ## Date: Feb 13, 2018
 **Learned:** 
 * Differences between handling of AllocBoxInst between Swift 4.0 and 4.1
+
 **Achieved:**
 * Examined possible issues with AllocBoxInst in different scenarios and wrote more tests
+
 **Next Week:**
 *work more on trying to resolve issue #12
 
 ## Date: Feb 20, 2018
 **Learned:** 
 * As of Swift 4.1 there were changes to the way protocols are handled by SIL
+
 **Achieved:**
 * Examined the differences in handling AllocBoxInst between Swift 4.0 and 4.1
+
 **Next Week:**
 * work more on trying to resolve issue #12
 
 ## Date: Feb 27, 2018
 **Learned:** 
 * handleAllocBoxInst() is caused by the improper handling on @inlineable methods
+
 **Achieved:**
 * Started working on applying coverage for switch_value instruction
+
 **Next Week:**
 * resolve issue with @inlineable
 * work more on handleSwitchValue()
