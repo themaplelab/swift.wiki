@@ -1,3 +1,22 @@
+
+### Cadence Report
+Date: Feb 28 - Mar 6
+
+##### Work Done:
+Generated output from lucid dreams test files
+
+##### Difficulties:
+Was unsure about how to actually test the files
+
+##### Learned:
+Why and how to use symlink
+All the previous lucid dreams test files are on the server so I didn't need to download them and do everything locally.
+
+##### Next Week:
+Bash file to automatically run through the tests and generate outputs
+
+
+
 ### Cadence Report
 Date: Feb 20 - Feb 27
 
