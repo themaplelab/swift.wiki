@@ -68,7 +68,7 @@
 
 #### Past Week:
 
-- Refactored `ApplySite`.
+- Refactored `ApplySite`. https://github.com/themaplelab/swift/pull/21
 - Support `BeginApplyInst`
 
 #### Next Week:
