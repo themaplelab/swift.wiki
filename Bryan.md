@@ -1,5 +1,11 @@
 ## Feb 14 - Feb 27
 ##### Work done:
+- Add if-statements to check if Float Literal is actually a float/double
+##### Next Week:
+- Work on `ThrowInst`
+
+## Feb 14 - Feb 27
+##### Work done:
 - Made a fix for DebugValueInst, created pull request, pending confirmation
 ##### Next Week:
 - Depends on discussion on FloatLiteral, might produce a fix
