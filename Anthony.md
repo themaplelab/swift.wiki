@@ -14,6 +14,7 @@ All the previous lucid dreams test files are on the server so I didn't need to d
 
 ##### Next Week:
 Bash file to automatically run through the tests and generate outputs
+Analyze the generated output files.
 
 
 
