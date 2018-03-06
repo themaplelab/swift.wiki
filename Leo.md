@@ -63,3 +63,14 @@
 #### Next Week:
 
 - `BeginApplyInst` (working on)
+
+## Date: Mar 6, 2018
+
+#### Past Week:
+
+- Refactored `ApplySite`.
+- Support `BeginApplyInst`
+
+#### Next Week:
+
+- Optimization passes.
