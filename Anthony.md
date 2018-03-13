@@ -12,9 +12,9 @@ Unsure what to look for when running tests with ./swiftc
 How to run through all files in a directory with bash
 
 ##### Next Week:
-Pull request
-Link swiftc to ninja build directory
-List of errors
+Pull request.
+Link swiftc to ninja build directory.
+List of errors.
 
 
 ### Cadence Report
