@@ -70,6 +70,16 @@
 
 ## Date: Mar 6, 2018
 **Learned:** 
+* how to use gdb to debug
+
+**Achieved:**
+*discovered the issue causing alloc_box to fail is because the instruction is handled as *Decl instead of *VarDecl
+
+**Next Week:**
+* move on to handleSwitchValue()
+
+## Date: Mar 13, 2018
+**Learned:** 
 
 **Achieved:**
 
