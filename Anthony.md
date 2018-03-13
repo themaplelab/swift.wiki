@@ -1,3 +1,19 @@
+### Cadence Report
+Date: Mar 7 - Mar 13
+
+##### Work Done:
+Added lucid dream test files to github
+Reviewed bash commands and scripts.
+
+##### Difficulties:
+Unsure what to look for when running tests with ./swiftc
+
+##### Learned:
+How to run through all files in a directory with bash
+
+##### Next Week:
+
+
 
 ### Cadence Report
 Date: Feb 28 - Mar 6
