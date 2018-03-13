@@ -74,3 +74,15 @@
 #### Next Week:
 
 - Optimization passes.
+
+## Date: Mar 13, 2018
+
+#### Past Week:
+
+- Support `BeginApplyInst` https://github.com/themaplelab/swift/pull/24
+- Code review https://github.com/themaplelab/swift/pull/23
+- Fix potential crash for `ApplyInst` https://github.com/themaplelab/swift/pull/21
+
+#### Next Week:
+
+- `partial_apply` instruction
