@@ -81,7 +81,7 @@
 
 - Support `BeginApplyInst` https://github.com/themaplelab/swift/pull/24
 - Code review https://github.com/themaplelab/swift/pull/23
-- Fix potential crash for `ApplyInst` https://github.com/themaplelab/swift/pull/21
+- Fix potential crash for `ApplyInst`; merge conflicts. https://github.com/themaplelab/swift/pull/21
 
 #### Next Week:
 
