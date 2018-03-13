@@ -1,3 +1,15 @@
+## Feb 7 - Mar 13
+##### Work done:
+- `ThrowInst`
+##### Difficulties:
+- Need to get familiarize with the new structure
+##### Learned:
+- ThrowInst throws existential_box, rather than the Error object
+##### Next Week:
+- Work on `alloc_existential_box`
+- Test `ThrowInst`
+- Work on printing symbol table if have time
+
 ## Feb 28 - Mar 6
 ##### Work done:
 - Add if-statements to check if Float Literal is actually a float/double
