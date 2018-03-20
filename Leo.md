@@ -86,3 +86,18 @@
 #### Next Week:
 
 - `partial_apply` instruction
+
+## Date: Mar 20, 2018
+
+#### Past Week:
+
+- Fix segfault in `handleAllocBoxInst()`. https://github.com/themaplelab/swift/pull/26
+- Test curried functions in WALA.
+
+#### Difficulties:
+
+- Curried functions are handled differently between Java and Swift.
+
+#### Next Week:
+
+- `partial_apply` instruction
