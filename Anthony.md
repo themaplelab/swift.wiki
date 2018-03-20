@@ -2,7 +2,7 @@
 Date: Mar 14 - Mar 20
 
 ##### Work Done:
-Submitted pull request for lucid dreams test files.
+Submitted pull request for lucid dreams test files. Changed my swiftc symlink to point to the one in the ninja build directory.
 Started looking into test case results.
 
 ##### Next Week:
