@@ -2,8 +2,9 @@
 Date: Mar 14 - Mar 20
 
 ##### Work Done:
-Submitted pull request for lucid dreams test files
-Started looking into test case results
+Submitted pull request for lucid dreams test files.
+
+Started looking into test case results.
 
 ##### Next Week:
 Create a report of test cases and their results/ errors
