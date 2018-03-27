@@ -80,7 +80,22 @@
 
 ## Date: Mar 13, 2018
 **Learned:** 
+* about the handleSwitchValue()
 
 **Achieved:**
+* Made a pull request for handleSwitchValue()
 
 **Next Week:**
+* start on handleEnumInst()
+
+## Date: Mar 20, 2018
+**Learned:** 
+* about the how enums are handled
+
+**Achieved:**
+* partial success implementing handleEnumInst
+* made changes to the handleSwitchValue() PR
+
+**Next Week:**
+* finish handleEnumInst
+* start on handleSwitchEnumInst()
