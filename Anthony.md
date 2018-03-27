@@ -1,4 +1,20 @@
 ### Cadence Report
+Date: Mar 21 - Mar 27
+
+##### Work Done:
+Looked into graphics/UI and import statements.
+
+##### Difficulties:
+Errors/not handled statements are hard to notice when running test files.
+
+##### Learned:
+Import statements cause "error: no such module" errors.
+
+##### Next Week:
+Look into adding arguments to allow for import statements
+
+
+### Cadence Report
 Date: Mar 14 - Mar 20
 
 ##### Work Done:
