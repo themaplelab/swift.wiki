@@ -1,3 +1,12 @@
+## Mar 21 - Mar 27
+##### Work done:
+- Investigate `AllocExistentialBox`
+##### Learned:
+- alloc_existential_box is only part of the initialization, it needs project_existential_box to store an address
+##### Next Week:
+- `AllocExistentialBox`
+- `ProjectExistentialBox`
+
 ## Mar 14 - Mar 20
 ##### Work done:
 - Finished up `ThrowInst`- pull request created
