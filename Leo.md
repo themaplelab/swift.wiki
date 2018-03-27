@@ -101,3 +101,19 @@
 #### Next Week:
 
 - `partial_apply` instruction
+
+## Date: Mar 20, 2018
+
+#### Past Week:
+
+- Support `partial_apply` instruction
+- Code review https://github.com/themaplelab/swift/pull/28 https://github.com/themaplelab/swift/pull/27
+- Test optimization passes
+
+#### Difficulties:
+
+- The compiler crashes when optimization passes are added.
+
+#### Next Week:
+
+- Optimization passes.
