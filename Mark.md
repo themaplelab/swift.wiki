@@ -99,3 +99,16 @@
 **Next Week:**
 * finish handleEnumInst
 * start on handleSwitchEnumInst()
+
+## Date: Mar 27, 2018
+**Learned:** 
+* how to properly handle unit instructions in WALA
+
+**Achieved:**
+* Fixed the Switch Value instruction PR
+* Created Switch Enum instruction PR
+* Created Enum instruction PR
+* Created Select Value instruction PR
+
+**Next Week:**
+* Continue with enum instructions
