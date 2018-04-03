@@ -110,6 +110,10 @@
 - Code review https://github.com/themaplelab/swift/pull/28 https://github.com/themaplelab/swift/pull/27
 - Test optimization passes
 
+#### Learnt:
+
+Some instructions will not be used for raw SIL.
+
 #### Difficulties:
 
 - The compiler crashes when optimization passes are added.
@@ -117,3 +121,16 @@
 #### Next Week:
 
 - Optimization passes.
+
+## Date: April 3, 2018
+
+#### Past Week:
+
+- `switch_value` instruction.
+- Print unhandled instructions.
+- Resolve conflicts.
+
+#### Next Week:
+
+- Wrap up.
+- Support switch statement.
