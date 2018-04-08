@@ -112,3 +112,9 @@
 
 **Next Week:**
 * Continue with enum instructions
+
+## Date: April 3, 2018
+
+**Achieved:**
+* Wrapped up the pull requests to match any changes needed
+* Completed slides for final presentation
