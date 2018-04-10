@@ -1,3 +1,9 @@
+## Mar 4 - Apr 10
+##### Work done:
+- `AllocExistentialBox` and `ProjectExistentialBox`
+##### Difficulties:
+- Things only match if I save the instruction in Symbol table after offsetting 0x48 bytes
+
 ## Mar 28 - Apr 3
 ##### Work done:
 - Continued on `AllocExistentialBox` and `ProjectExistentialBox`
