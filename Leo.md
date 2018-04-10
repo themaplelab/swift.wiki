@@ -134,3 +134,13 @@ Some instructions will not be used for raw SIL.
 
 - Wrap up.
 - Support switch statement.
+
+## Date: April 10, 2018
+
+#### Past Week:
+
+- `switch_value` instruction.
+- `cond_br` instruction
+
+#### Next Week:
+- Refactor?
