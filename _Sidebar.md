@@ -1,10 +1,11 @@
 [[Home]]
 
-UCOSP 2018:
+Summer 2018:
 - [[Leo]]
 - [[Bryan]]
 - [[Mark]]
 - [[Chen]]
+- [[Taufique]]
 
 [[Getting Started]]
 
