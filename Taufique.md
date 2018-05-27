@@ -1,7 +1,10 @@
 ### Week: May 22, 2018 - May 29, 2018
 
 ##### Planned Works:
-- [ ] Build the projects (`WALA`, `Swift-WALA`, `Swift`)
+- [ ] Build the project
+  - [ ] Build `WALA`
+  - [ ] Build `Swift-WALA`
+  - [ ] Build `Swift` for WALA integration
 - [ ] Make a small contribution just to get things started
 
 ##### Difficulties:
