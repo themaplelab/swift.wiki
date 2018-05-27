@@ -1,10 +1,15 @@
 ### Week: May 22, 2018 - May 29, 2018
 
-**Targets**
-- [ ] Do necessary builds (`WALA`, `Swift-WALA` and `Swift`)
-- [ ] Study and learn `SIL`
-- [ ] Learn how `WALA` and `Swift` interacts and where to make changes
-- [ ] Make a very simple change to get started
+##### Planned Works:
+- [ ] Build the projects (`WALA`, `Swift-WALA`, `Swift`)
+- [ ] Make a small contribution just to get things started
 
-**Comments**
-- No blocker so far
+##### Difficulties:
+- None so far
+
+##### Planned Learnings:
+- [ ] Swift Intermediate Language
+- [ ] Preliminary Understanding of Swift flow, WALA flow and how Swift and WALA interacts
+
+##### Next Week:
+- Upcoming
