@@ -2,13 +2,13 @@
 
 ##### Planned Works:
 - [ ] Build the project
-  - [ ] Build `WALA`
-  - [ ] Build `Swift-WALA`
+  - [x] Build `WALA`
+  - [x] Build `Swift-WALA`
   - [ ] Build `Swift` for WALA integration
 - [ ] Make a small contribution just to get things started
 
-##### Difficulties:
-- None so far
+##### Difficulties Faced:
+- Current blocker: Swift build
 
 ##### Planned Learnings:
 - [ ] Swift Intermediate Language
