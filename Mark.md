@@ -118,3 +118,17 @@
 **Achieved:**
 * Wrapped up the pull requests to match any changes needed
 * Completed slides for final presentation
+
+## Date: May 23, 2018
+**Issues**
+* difficulty accessing the remote server after the migration to HDD
+
+**Learned:** 
+* about the unchecked_enum_data instruction
+
+**Achieved:**
+* resolved merge conflicts, merged and closed issues 32, 33 and 35
+
+**Next Week:**
+* finish pull request for unchecked_enum_data instruction
+* begin the init_enum_data_addr instruction
