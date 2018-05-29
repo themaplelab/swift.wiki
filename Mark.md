@@ -119,7 +119,7 @@
 * Wrapped up the pull requests to match any changes needed
 * Completed slides for final presentation
 
-## Date: May 23, 2018
+## Date: May 29, 2018
 **Issues**
 * difficulty accessing the remote server after the migration to HDD
 
