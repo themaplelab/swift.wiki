@@ -1,1 +1,1 @@
-(forthcoming)
+- Before inserting instruction to SymbolTable or NodeMap, check if the instruction inherit from ValueBase. If so, cast it to ValueBase before inserting.
