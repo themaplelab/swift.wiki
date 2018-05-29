@@ -5,8 +5,9 @@
   - [x] Build `WALA`
   - [x] Build `Swift-WALA`
   - [x] Build `Swift` for WALA integration
+- [x] Understand source code to get idea of how Swift and WALA interacts
+- [ ] Understand source code to get idea where and how to make change
 - [ ] Learn about Swift Intermediate Language
-- [ ] Get Preliminary Understanding of Swift flow, WALA flow and how Swift and WALA interacts
 - [ ] Make a small contribution just to get things started
 
 ##### Difficulties:
