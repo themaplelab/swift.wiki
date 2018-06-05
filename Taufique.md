@@ -4,7 +4,8 @@
 ##### Works:
 - [x] Understand source code to get idea where and how to make change
 - [ ] Learn about Swift Intermediate Language
-- [x] Make a small contribution just to get things started
+- [x] Make a small contribution just to get things started.
+- [x] Added support for `dealloc_stack` instruction
 
 ##### Difficulties and Blockers:
 - Lost track at a point from `SILWalaInstructionVisitor:visitSILBasicBlock`.  Plus couldn't figure out answers to some of my questions regarding the source code and our changes. So couldn't find out complete flow and concept is unclear.
