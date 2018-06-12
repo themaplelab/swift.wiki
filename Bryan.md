@@ -1,8 +1,21 @@
+## Jun 6 - Jun 12
+##### Work done:
+- End Borrow
+- End Access
+##### Next Week:
+- Destroy value
+
+## May 30 - Jun 5
+##### Work done:
+- Investigating End borrow
+##### Next Week:
+- End Borrow
+- End Access
+
 ## May 23 - May 29
 ##### Work done:
 - Properly fixed the 0x48 offset issue, and made fix for other types that has the same issue
 - Looked into the build issue with latest LLVM
-##### Next Week:
 
 ## May 16 - May 22
 ##### Work done:
