@@ -1,3 +1,17 @@
+### Week: June 6, 2018 - June 12, 2018
+
+##### Works:
+- [x] Removed duplicate definition of `visitMetatypeInst` function
+- [ ] Get and idea of when and which SIL instruction affects `SymbolTable`, `NodeMap` and `NodeList`
+- [ ] If possible add support for new instruction that affects these data structures
+
+##### Difficulties and Blockers:
+- None
+
+##### Next Week:
+- Upcoming
+
+***
 
 ### Week: May 30, 2018 - June 5, 2018
 
@@ -11,7 +25,8 @@
 - Lost track at a point from `SILWalaInstructionVisitor:visitSILBasicBlock`.  Plus couldn't figure out answers to some of my questions regarding the source code and our changes. So couldn't find out complete flow and concept is unclear.
 
 ##### Next Week:
-- Upcoming
+- Get and idea of when and which SIL instruction affects SymbolTable, NodeMap and NodeList
+- If possible add support for new instruction that affects these data structures
 
 
 ***
