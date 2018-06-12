@@ -6,7 +6,7 @@
 - [ ] If possible add support for new instruction that affects these data structures
 
 ##### Difficulties and Blockers:
-- None
+- Couldn't grasp at which occasion the data structures would be modified. So couldn't support any new instruction that needs modification of the data structures.
 
 ##### Next Week:
 - Upcoming
