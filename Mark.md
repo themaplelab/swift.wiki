@@ -150,5 +150,6 @@
 * Created a pull request for destroy_value instruction
 * Created a pull request for struct instruction
 * Created a pull request for witness_method instruction
+
 **Next Week:**
 * Start select_enum instruction
