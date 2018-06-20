@@ -132,3 +132,22 @@
 **Next Week:**
 * finish pull request for unchecked_enum_data instruction
 * begin the init_enum_data_addr instruction
+
+## Date: June 5, 2018
+**Issues**
+* Laptop was broken so I was unable to commit changes
+**Achieved:**
+* Started implementing solution for copy_addr instruction
+**Next Week:**
+* Finished solution for copy_addr
+
+## Date: June 12, 2018
+**Issues**
+**Achieved:**
+* Created a pull request for copy_addr instruction
+* Created a pull request for destroy_addr instruction
+* Created a pull request for destroy_value instruction
+* Created a pull request for struct instruction
+* Created a pull request for witness_method instruction
+**Next Week:**
+* Start select_enum instruction
