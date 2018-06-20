@@ -1,3 +1,17 @@
+### Week: June 13, 2018 - June 19, 2018
+
+##### Works:
+- [x] Added WALA support for `dealloc_box` instruction
+- [x] Made SymbolTable modification from `alloc_stack` instruction support 
+
+##### Difficulties and Blockers:
+- Was out of city and was at some place with limited internet access. So didn't have much opportunity to learn and do anything new.
+
+##### Next Week:
+- Upcoming
+
+***
+
 ### Week: June 6, 2018 - June 12, 2018
 
 ##### Works:
