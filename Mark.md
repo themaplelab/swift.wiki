@@ -136,13 +136,14 @@
 ## Date: June 5, 2018
 **Issues**
 * Laptop was broken so I was unable to commit changes
+
 **Achieved:**
 * Started implementing solution for copy_addr instruction
+
 **Next Week:**
 * Finished solution for copy_addr
 
 ## Date: June 12, 2018
-**Issues**
 **Achieved:**
 * Created a pull request for copy_addr instruction
 * Created a pull request for destroy_addr instruction
