@@ -149,7 +149,25 @@
 * Created a pull request for destroy_addr instruction
 * Created a pull request for destroy_value instruction
 * Created a pull request for struct instruction
-* Created a pull request for witness_method instruction
 
 **Next Week:**
 * Start select_enum instruction
+
+## Date: June 19, 2018
+**Achieved:**
+* Created a pull request for witness_method instruction
+* Created a pull request for select_enum instruction
+
+**Next Week:**
+* Start convert_function instruction
+* Start tuple instruction
+
+## Date: June 26, 2018
+**Achieved:**
+* Created a pull request for convert_function instruction
+* Created a pull request for tuple instruction
+
+**Next Week:**
+* Start instruction ref_element_addr
+* Start instruction address_to_pointer
+* Start instruction thin_function_to_pointer
