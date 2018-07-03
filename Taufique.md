@@ -1,3 +1,18 @@
+### Week: June 20, 2018 - July 3, 2018
+
+##### Works:
+- [x] Gained some momentum on understanding SIL instructions. Made little bit of study on SIL and now the dexcription of SIL documentation doesn't seem as vague as it used to appear before.
+- [ ] Support `index_addr` instruction (Issue 77)
+
+##### Difficulties and Blockers:
+- Not that much.
+
+##### Next Week:
+- Complete `index_addr` instruction (Issue 77)
+- Support `tuple_extract` instruction (Issue 78)
+
+***
+
 ### Week: June 13, 2018 - June 19, 2018
 
 ##### Works:
@@ -8,7 +23,7 @@
 - Was out of city and was at some place with limited internet access. So didn't have much opportunity to learn and do anything new.
 
 ##### Next Week:
-- Upcoming
+- Pick up some instruction to work on which would necessitate both of the data structures - `SymbolTable` and `NodeMap`.
 
 ***
 
