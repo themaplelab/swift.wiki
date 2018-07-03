@@ -144,3 +144,13 @@ Some instructions will not be used for raw SIL.
 
 #### Next Week:
 - Refactor?
+
+
+## Date: July 3, 2018
+
+#### Past Week:
+
+- Move files to swift-wala repo.
+
+#### Next Week:
+- Add more functions in swift-wala.
