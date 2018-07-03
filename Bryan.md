@@ -1,10 +1,14 @@
+## Jun 22 - Jul 3
+##### Work done:
+- Finished Builtin Inst
+##### Next Week:
+- metatype
+
 ## Jun 13 - Jun 21
 ##### Work done:
 - Looking into DestroyValue
 ##### Learned:
 - Some SIL Type are Trivial, AddressOnly, Loadable, and are handled differently when destroyed
-##### Next Week:
-- Continue on DestroyValue
 
 ## Jun 6 - Jun 12
 ##### Work done:
