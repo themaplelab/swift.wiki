@@ -172,7 +172,7 @@
 * Start instruction address_to_pointer
 * Start instruction thin_function_to_pointer
 
-## Date: July 10, 2018
+## Date: July 3, 2018
 **Achieved:**
 * Created a pull request for begin_unpaired_access
 * Created a pull request for tuple instruction
