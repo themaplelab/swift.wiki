@@ -74,6 +74,9 @@
 #### Next Week:
 
 - Optimization passes.
+  function test2() public returns (uint8) {
+    return 2;
+  }
 
 ## Date: Mar 13, 2018
 
@@ -102,7 +105,10 @@
 
 - `partial_apply` instruction
 
-## Date: Mar 20, 2018
+## Date: Mar 20, 2018  function test2() public returns (uint8) {
+    return 2;
+  }
+
 
 #### Past Week:
 
@@ -154,3 +160,12 @@ Some instructions will not be used for raw SIL.
 
 #### Next Week:
 - Add more functions in swift-wala.
+
+## Date: July 3, 2018
+
+#### Past Week:
+
+- Move files to swift-wala repo.
+
+#### Next Week:
+- Prepare to move to swift-wala repo.
