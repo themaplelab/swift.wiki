@@ -1,8 +1,14 @@
+## Jul 4 - Jul 10
+##### Work done:
+- init_existential_addr
+##### Next Week:
+- init_existential_value
+
 ## Jun 22 - Jul 3
 ##### Work done:
 - Finished Builtin Inst
 ##### Next Week:
-- metatype
+- init_existential_addr
 
 ## Jun 13 - Jun 21
 ##### Work done:
