@@ -1,3 +1,17 @@
+### Week: July 4, 2018 - July 10, 2018
+
+##### Works:
+- [x] Had discussion with Mark for better understanding
+- [x] Support `index_addr` instruction (Issue 77) 
+
+##### Difficulties and Blockers:
+- Not that much.
+
+##### Next Week:
+- Support `tuple_extract` instruction (Issue 78)
+
+***
+
 ### Week: June 20, 2018 - July 3, 2018
 
 ##### Works:
