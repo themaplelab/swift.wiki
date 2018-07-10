@@ -171,3 +171,17 @@
 * Start instruction ref_element_addr
 * Start instruction address_to_pointer
 * Start instruction thin_function_to_pointer
+
+## Date: July 10, 2018
+**Achieved:**
+* Created a pull request for begin_unpaired_access
+* Created a pull request for tuple instruction
+* Created a pull request for convert_function
+* Created a pull request for select_enum
+* Worked with Taufique on Index_addr and helped him understand the code base
+
+**Next Week:**
+* Start instruction witness_method_inst
+* Start instruction ref_element_addr
+* Start instruction end_unpair_access
+* Start instruction address_to_pointer
