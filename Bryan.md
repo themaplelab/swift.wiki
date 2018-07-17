@@ -1,3 +1,13 @@
+## Jul 11 - Jul 17
+##### Work done:
+- deinit_existential_addr
+- init_existential_value
+- deinit_existential_value
+##### Next Week:
+- end_apply
+- abort_apply
+- init_existential_metatype
+
 ## Jul 4 - Jul 10
 ##### Work done:
 - init_existential_addr
