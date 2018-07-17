@@ -1,3 +1,18 @@
+### Week: July 11, 2018 - July 17, 2018
+
+##### Works:
+- Worked on `tuple_extract` instruction (Incomplete)
+- Completed `index_addr` instruction
+
+##### Difficulties and Blockers:
+- Not that much
+
+##### Next Week:
+- Complete `tuple_extract` instruction (Issue 78)
+- Start working on `tail_addr` instruction
+
+***
+
 ### Week: July 4, 2018 - July 10, 2018
 
 ##### Works:
