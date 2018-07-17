@@ -185,3 +185,12 @@
 * Start instruction ref_element_addr
 * Start instruction end_unpair_access
 * Start instruction address_to_pointer
+
+## Date: July 10, 2018
+**Achieved:**
+* Created a pull request for ref_element_addr
+* Working with Taufique to resolve index_addr
+* Started working to remove nullptr's from Code
+
+**Next Week:**
+* Continue to remove nullptr returns
