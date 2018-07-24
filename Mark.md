@@ -194,3 +194,16 @@
 
 **Next Week:**
 * Continue to remove nullptr returns
+
+## Date: July 17, 2018
+**Achieved:**
+* Created a pull request for thin_function_to_pointer
+* Created a pull request for address_to_pointer
+* Created a pull request for witness_method
+* Created a pull request for struct_extract
+* Created a pull request for struct_element_addr
+* Worked with Taufique on the tuple_extract
+
+**Next Week:**
+* Upcast instruction
+* Tail Addr instruction
