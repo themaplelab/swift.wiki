@@ -1,3 +1,17 @@
+### Week: July 18, 2018 - July 24, 2018
+
+##### Works:
+- Completed `tuple_extract` instruction handling
+
+##### Difficulties and Blockers:
+- Not that much
+
+##### Next Week:
+- Incorporate reviews of pull request into the `tuple_extract` instruction handling
+- Work on `pointer_to_address` instruction (Issue 81)
+
+***
+
 ### Week: July 11, 2018 - July 17, 2018
 
 ##### Works:
