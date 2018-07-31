@@ -1,3 +1,17 @@
+### Week: July 25, 2018 - July 31, 2018
+
+##### Works:
+- Worked on `pointer_to_address` instruction
+- Worked on `mark_uninitialized` instruction
+
+##### Difficulties and Blockers:
+- Not that much
+
+##### Next Week:
+- Test file no 53 is complete. Find out new instruction from other test files.
+
+***
+
 ### Week: July 18, 2018 - July 24, 2018
 
 ##### Works:
