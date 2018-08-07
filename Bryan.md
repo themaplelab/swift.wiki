@@ -1,3 +1,17 @@
+## Jul 24 - Aug 7
+##### Work done:
+- init_existential_metatype
+##### Next week:
+- More on Protocol and Protocol Composition Types (Existential-s)
+
+
+## Jul 18 - Jul 24
+##### Work done:
+- end_apply
+- abort_apply
+##### Next Week:
+- init_existential_metatype
+
 ## Jul 11 - Jul 17
 ##### Work done:
 - deinit_existential_addr
