@@ -207,3 +207,25 @@
 **Next Week:**
 * Upcast instruction
 * Tail Addr instruction
+
+## Date: July 24, 2018
+**Achieved:**
+* Created a pull request for class_method
+* Created a pull request for unchecked_ref_cast
+* Created a pull request for unchecked_ownership_conversion
+* Created a pull request for dealloc_ref
+* Created a pull request for upcast
+* Created a pull request for destroy_value
+* Created a pull request for destroy_addr
+* Created a pull request for tail_addr
+
+## Date: July 31, 2018
+**Achieved:**
+* Created a pull request for alloc_ref
+* Created a pull request for store_borrow
+* Created a pull request for alloc_value_buffer
+* Created a pull request for init_existential_ref
+* Created a pull request for checked_cast_branch_addr
+* Created a pull request for dealloc_value_buffer
+* Created a pull request for switch_enum_addr
+* Created a pull request for unchecked_take_enum_data_addr
