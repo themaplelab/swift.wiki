@@ -229,3 +229,18 @@
 * Created a pull request for dealloc_value_buffer
 * Created a pull request for switch_enum_addr
 * Created a pull request for unchecked_take_enum_data_addr
+
+## Date: August 21, 2018
+**Achieved:**
+* Created a pull request for init_enum_data_addr
+* Created a pull request for inject_enum_data_addr
+* Created a pull request for bond_fail
+* Created a pull request for mark_dependence
+* Created a pull request for strong_unpin
+* Created a pull request for raw_pointer_to_ref
+* Created a pull request for checked_cast_branch
+* Created a pull request for objc_method
+* Created a pull request for checked_addr_cast
+* Created a pull request for ref_to_raw_pointer
+* Created a pull request for ref_tail_addr
+* Created a pull request for pointer_to_thin_function
