@@ -1,3 +1,17 @@
+### Week: August 1, 2018 - August 7, 2018
+
+##### Works:
+- Worked on `mark_function_escape` instruction
+- Scanned for test files from #53 up to #36 to list down instruction not been covered yet.
+
+##### Difficulties and Blockers:
+- Not much
+
+##### Next Week:
+- Work on `end_lifetime` instruction
+
+***
+
 ### Week: July 25, 2018 - July 31, 2018
 
 ##### Works:
