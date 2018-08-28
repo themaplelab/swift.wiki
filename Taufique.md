@@ -1,3 +1,17 @@
+### Week: August 21, 2018 - August 28, 2018
+
+##### Works:
+- Worked on `end_lifetime` instruction
+- Fixed build break of wala branch
+
+##### Difficulties and Blockers:
+- Not much
+
+##### Next Week:
+- Didn't decide yet
+
+***
+
 ### Week: August 1, 2018 - August 7, 2018
 
 ##### Works:
